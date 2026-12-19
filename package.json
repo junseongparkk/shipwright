@@ -1,0 +1,22 @@
+{
+  "name": "shipwright",
+  "version": "2.2.1",
+  "private": true,
+  "description": "Release readiness for Jira, with receipts.",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test",
+    "mcp:session": "node tools/mcp-client.mjs --out session/mcp-session.ndjson"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.0",
+    "@forge/bridge": "^7.5.0",
+    "@forge/resolver": "^2.0.2",
+    "esbuild": "^0.28.2"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "yaml": "^2.9.1"
+  }
+}

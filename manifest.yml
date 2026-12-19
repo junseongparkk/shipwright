@@ -1,0 +1,99 @@
+modules:
+  jira:globalPage:
+    - key: shipwright-global-page
+      resource: main
+      resolver:
+        function: resolver
+      title: Shipwright
+      layout: blank
+  rovo:mcp:
+    - key: shipwright-mcp
+      name: Shipwright
+      tools:
+        - check-release-readiness
+        - list-release-blockers
+        - explain-readiness-check
+  rovo:skill:
+    - key: release-readiness
+      source:
+        dir: skills/release-readiness
+      dependencies:
+        tools:
+          - check-release-readiness
+          - list-release-blockers
+          - explain-readiness-check
+  action:
+    - key: check-release-readiness
+      name: Check release readiness
+      function: checkReadiness
+      actionVerb: GET
+      description: Run Shipwright's deterministic release readiness check and return the verdict, score, failing checks with issue keys, and the input hash.
+      inputs:
+        projectKey:
+          title: Project key
+          type: string
+          required: true
+          description: The Jira project key to check, for example PAY.
+        versionId:
+          title: Version id
+          type: string
+          required: false
+          description: The fix version id to check. Omit it to check all unresolved work in the project.
+        versionName:
+          title: Version name
+          type: string
+          required: false
+          description: The readable name of that version, used in the answer.
+    - key: list-release-blockers
+      name: List release blockers
+      function: listBlockers
+      actionVerb: GET
+      description: List only what stands between a release and a green light, grouped by check, with the issue keys and reasons to open.
+      inputs:
+        projectKey:
+          title: Project key
+          type: string
+          required: true
+          description: The Jira project key to check, for example PAY.
+        versionId:
+          title: Version id
+          type: string
+          required: false
+          description: The fix version id to check. Omit it to check all unresolved work in the project.
+        versionName:
+          title: Version name
+          type: string
+          required: false
+          description: The readable name of that version, used in the answer.
+    - key: explain-readiness-check
+      name: Explain a readiness check
+      function: explainCheck
+      actionVerb: GET
+      description: "Explain how Shipwright measures a readiness check: the question it answers, its weight, and the exact rule it applies."
+      inputs:
+        checkId:
+          title: Check id
+          type: string
+          required: false
+          description: One of blockers, dependencies, owners, movement, acceptance, estimates, scope, duesweep, subtasks, pullrequests. Omit for all.
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: checkReadiness
+      handler: index.checkReadiness
+    - key: listBlockers
+      handler: index.listBlockers
+    - key: explainCheck
+      handler: index.explainCheck
+resources:
+  - key: main
+    path: static/build
+permissions:
+  scopes:
+    - read:jira-work
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/9cf74709-3455-435e-a372-888fdf03e67c
