@@ -1,0 +1,15 @@
+{
+  "isLast": true,
+  "values": [
+    {
+      "key": "PAY",
+      "name": "Payments Platform",
+      "avatarUrls": {
+        "24x24": "https://example.atlassian.net/avatar/PAY"
+      }
+    }
+  ],
+  "maxResults": 50,
+  "startAt": 0,
+  "total": 1
+}

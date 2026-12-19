@@ -1,0 +1,249 @@
+{
+  "isLast": true,
+  "issues": [
+    {
+      "id": "30040",
+      "key": "PAY-151",
+      "fields": {
+        "summary": "Legacy redirect for old checkout URL",
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "key": "indeterminate"
+          }
+        },
+        "assignee": {
+          "displayName": "Jae Kim",
+          "avatarUrls": {}
+        },
+        "priority": {
+          "name": "Low"
+        },
+        "issuetype": {
+          "name": "Task"
+        },
+        "created": "2026-10-04T09:00:00.000+0900",
+        "updated": "2026-11-25T18:00:00.000+0900",
+        "duedate": null,
+        "labels": [],
+        "issuelinks": [],
+        "subtasks": [],
+        "description": {
+          "type": "doc",
+          "version": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Context, screenshots and links only."
+                }
+              ]
+            }
+          ]
+        },
+        "customfield_10016": 2,
+        "customfield_10017": 8
+      }
+    },
+    {
+      "id": "30041",
+      "key": "PAY-160",
+      "fields": {
+        "summary": "Checkout smoke tests in CI",
+        "status": {
+          "name": "Done",
+          "statusCategory": {
+            "key": "done"
+          }
+        },
+        "assignee": {
+          "displayName": "Evan Cho",
+          "avatarUrls": {}
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "name": "Task"
+        },
+        "created": "2026-10-08T09:00:00.000+0900",
+        "updated": "2026-12-09T18:00:00.000+0900",
+        "duedate": null,
+        "labels": [],
+        "parent": {
+          "key": "PAY-98"
+        },
+        "issuelinks": [],
+        "subtasks": [],
+        "description": {
+          "type": "doc",
+          "version": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Acceptance criteria: described in the ticket."
+                }
+              ]
+            }
+          ]
+        },
+        "customfield_10016": 2,
+        "customfield_10017": 8
+      }
+    },
+    {
+      "id": "30042",
+      "key": "PAY-161",
+      "fields": {
+        "summary": "Merchant-facing release notes",
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "key": "indeterminate"
+          }
+        },
+        "assignee": {
+          "displayName": "Sora Lee",
+          "avatarUrls": {}
+        },
+        "priority": {
+          "name": "Low"
+        },
+        "issuetype": {
+          "name": "Task"
+        },
+        "created": "2026-10-15T09:00:00.000+0900",
+        "updated": "2026-12-12T18:00:00.000+0900",
+        "duedate": null,
+        "labels": [],
+        "parent": {
+          "key": "PAY-100"
+        },
+        "issuelinks": [],
+        "subtasks": [],
+        "description": {
+          "type": "doc",
+          "version": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Acceptance criteria: described in the ticket."
+                }
+              ]
+            }
+          ]
+        },
+        "customfield_10016": 1,
+        "customfield_10017": 4
+      }
+    },
+    {
+      "id": "30043",
+      "key": "PAY-162",
+      "fields": {
+        "summary": "Load test: 2x peak traffic",
+        "status": {
+          "name": "Done",
+          "statusCategory": {
+            "key": "done"
+          }
+        },
+        "assignee": {
+          "displayName": "Mina Park",
+          "avatarUrls": {}
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "name": "Task"
+        },
+        "created": "2026-10-16T09:00:00.000+0900",
+        "updated": "2026-12-10T18:00:00.000+0900",
+        "duedate": null,
+        "labels": [],
+        "parent": {
+          "key": "PAY-98"
+        },
+        "issuelinks": [],
+        "subtasks": [],
+        "description": {
+          "type": "doc",
+          "version": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Acceptance criteria: described in the ticket."
+                }
+              ]
+            }
+          ]
+        },
+        "customfield_10016": 3,
+        "customfield_10017": 12
+      }
+    },
+    {
+      "id": "30044",
+      "key": "PAY-163",
+      "fields": {
+        "summary": "Rollback runbook review",
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "assignee": {
+          "displayName": "Evan Cho",
+          "avatarUrls": {}
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "issuetype": {
+          "name": "Task"
+        },
+        "created": "2026-11-20T09:00:00.000+0900",
+        "updated": "2026-12-09T18:00:00.000+0900",
+        "duedate": "2026-12-18",
+        "labels": [
+          "runbook"
+        ],
+        "parent": {
+          "key": "PAY-98"
+        },
+        "issuelinks": [],
+        "subtasks": [],
+        "description": {
+          "type": "doc",
+          "version": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Acceptance criteria: described in the ticket."
+                }
+              ]
+            }
+          ]
+        },
+        "customfield_10016": 1,
+        "customfield_10017": 4
+      }
+    }
+  ]
+}

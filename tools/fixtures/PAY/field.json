@@ -1,0 +1,111 @@
+[
+  {
+    "id": "summary",
+    "name": "Summary",
+    "schema": {
+      "type": "string"
+    }
+  },
+  {
+    "id": "status",
+    "name": "Status",
+    "schema": {
+      "type": "status"
+    }
+  },
+  {
+    "id": "assignee",
+    "name": "Assignee",
+    "schema": {
+      "type": "user"
+    }
+  },
+  {
+    "id": "priority",
+    "name": "Priority",
+    "schema": {
+      "type": "priority"
+    }
+  },
+  {
+    "id": "issuetype",
+    "name": "Issue Type",
+    "schema": {
+      "type": "issuetype"
+    }
+  },
+  {
+    "id": "created",
+    "name": "Created",
+    "schema": {
+      "type": "datetime"
+    }
+  },
+  {
+    "id": "updated",
+    "name": "Updated",
+    "schema": {
+      "type": "datetime"
+    }
+  },
+  {
+    "id": "duedate",
+    "name": "Due date",
+    "schema": {
+      "type": "date"
+    }
+  },
+  {
+    "id": "labels",
+    "name": "Labels",
+    "schema": {
+      "type": "array",
+      "items": "string"
+    }
+  },
+  {
+    "id": "parent",
+    "name": "Parent",
+    "schema": {
+      "type": "issuelink"
+    }
+  },
+  {
+    "id": "issuelinks",
+    "name": "Issue Links",
+    "schema": {
+      "type": "array",
+      "items": "issuelinks"
+    }
+  },
+  {
+    "id": "subtasks",
+    "name": "Sub-Tasks",
+    "schema": {
+      "type": "array",
+      "items": "issuelinks"
+    }
+  },
+  {
+    "id": "description",
+    "name": "Description",
+    "schema": {
+      "type": "doc"
+    }
+  },
+  {
+    "id": "customfield_10016",
+    "name": "Story Points",
+    "schema": {
+      "type": "number"
+    }
+  },
+  {
+    "id": "customfield_10017",
+    "name": "Original estimate",
+    "schema": {
+      "type": "number",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:float"
+    }
+  }
+]

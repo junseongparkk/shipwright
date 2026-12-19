@@ -1,0 +1,18 @@
+{
+  "recordedFor": "PAY · Checkout v3 — 2026.12",
+  "recordedAt": "2026-12-17T11:37:08.969Z",
+  "source": "src/core/demo.js (fictional sample release)",
+  "note": "Bodies follow the Jira Cloud REST v3 response shapes; no customer data.",
+  "paths": {
+    "field": "/rest/api/3/field",
+    "project": "/rest/api/3/project/PAY",
+    "versions": "/rest/api/3/project/PAY/versions",
+    "projectSearch": "/rest/api/3/project/search",
+    "search": "/rest/api/3/search/jql",
+    "devStatus": "/rest/dev-status/latest/issue/detail"
+  },
+  "searchPages": 2,
+  "issues": 45,
+  "inFlight": 17,
+  "pullRequests": 3
+}

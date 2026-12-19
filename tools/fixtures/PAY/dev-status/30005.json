@@ -1,0 +1,19 @@
+{
+  "detail": [
+    {
+      "instance": {
+        "name": "bitbucket.org",
+        "typeName": "Bitbucket"
+      },
+      "pullRequests": [
+        {
+          "id": "4821",
+          "name": "feat: 3ds2 challenge window",
+          "status": "OPEN",
+          "url": "https://bitbucket.org/example/payments/pull-requests/4821",
+          "lastUpdate": "2026-12-11T18:00:00.000+0900"
+        }
+      ]
+    }
+  ]
+}
