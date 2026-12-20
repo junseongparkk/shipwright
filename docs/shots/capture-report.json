@@ -1,0 +1,42 @@
+[
+  {
+    "shot": "mcp-tools",
+    "file": "docs/shots/mcp-tools.png",
+    "bytes": 189295
+  },
+  {
+    "shot": "mcp-verdict",
+    "file": "docs/shots/mcp-verdict.png",
+    "bytes": 206211
+  },
+  {
+    "shot": "mcp-blockers",
+    "file": "docs/shots/mcp-blockers.png",
+    "bytes": 178284
+  },
+  {
+    "shot": "mcp-explain",
+    "file": "docs/shots/mcp-explain.png",
+    "bytes": 57880
+  },
+  {
+    "shot": "mcp-guard",
+    "file": "docs/shots/mcp-guard.png",
+    "bytes": 35923
+  },
+  {
+    "shot": "mcp-full",
+    "file": "docs/shots/mcp-full.png",
+    "bytes": 1042570
+  },
+  {
+    "shot": "app-verdict",
+    "file": "docs/shots/app-verdict.png",
+    "bytes": 616880
+  },
+  {
+    "shot": "app-partial",
+    "file": "docs/shots/app-partial.png",
+    "bytes": 477809
+  }
+]
