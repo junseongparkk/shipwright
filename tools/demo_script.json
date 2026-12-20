@@ -1,0 +1,62 @@
+[
+  {
+    "id": "title",
+    "page": "title",
+    "text": "Shipwright: release readiness with receipts. Built on Atlassian Forge for Codegeist 2026.",
+    "actions": []
+  },
+  {
+    "id": "load",
+    "page": "index",
+    "text": "This is a Jira release six days out. Shipwright reads every issue in the version and answers one question: can this ship on time?",
+    "actions": ["wait-verdict"]
+  },
+  {
+    "id": "verdict",
+    "page": "index",
+    "text": "The verdict is blocked, at thirty five out of one hundred. Fix first lists the six issues to start with, and every line names the issue it came from.",
+    "actions": ["scroll-fix"]
+  },
+  {
+    "id": "checks",
+    "page": "index",
+    "text": "Open a check and it shows the rule it applied, not a number someone guessed. Two blockers are still open, and blockers are required, so the release cannot be green while they are.",
+    "actions": ["open-blockers"]
+  },
+  {
+    "id": "newchecks",
+    "page": "index",
+    "text": "Two checks are new in this build. Due dates that land after the release date, and blocked-by links that point at another project: the dependency a single board never shows.",
+    "actions": ["open-dependencies", "open-duesweep"]
+  },
+  {
+    "id": "projection",
+    "page": "index",
+    "text": "If you fixed one thing, each option re-runs the same engine and shows the score that would follow. These numbers are computed, not estimated.",
+    "actions": ["scroll-projection"]
+  },
+  {
+    "id": "attestation",
+    "page": "index",
+    "text": "Every result carries a hash of the exact inputs behind it, so two people can prove they are looking at the same release.",
+    "actions": ["scroll-provenance", "copy-attestation"]
+  },
+  {
+    "id": "partial",
+    "page": "partial",
+    "text": "And when the scan cannot read everything, the same engine refuses to say ready: one hundred out of one hundred, still only almost ready.",
+    "actions": ["wait-verdict"]
+  },
+  {
+    "id": "tools",
+    "page": "mcp",
+    "text": "The same engine is exposed to agents as three read-only Rovo MCP tools: check release readiness, list release blockers, and explain a check. Every answer cites its input hash.",
+    "actions": ["scroll-tools"]
+  },
+  {
+    "id": "close",
+    "page": "mcp",
+    "text": "It reads with your permissions, it never writes to Jira, and no model decides the verdict. Shipwright. The install link is in the submission.",
+    "actions": ["scroll-tools-end"]
+  }
+]
