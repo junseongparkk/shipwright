@@ -1,0 +1,114 @@
+{
+  "client": "mcp-inspector 0.0.1 (stdio)",
+  "server": "shipwright 2.2.1",
+  "transport": "stdio · newline-delimited JSON-RPC 2.0",
+  "recordedAt": "2026-12-19T06:56:39.552Z",
+  "durationMs": 157,
+  "exchanges": 19,
+  "bytes": 49697,
+  "calls": [
+    {
+      "label": "initialize",
+      "method": "initialize",
+      "id": 1,
+      "ms": 49,
+      "ok": true,
+      "note": "2025-06-18 · shipwright 2.2.1",
+      "sentAt": 1797663399552
+    },
+    {
+      "label": "initialized",
+      "method": "notifications/initialized",
+      "id": null,
+      "ms": 0,
+      "ok": null,
+      "note": "",
+      "sentAt": 1797663399601
+    },
+    {
+      "label": "tools/list",
+      "method": "tools/list",
+      "id": 2,
+      "ms": 1,
+      "ok": true,
+      "note": "3 tools",
+      "sentAt": 1797663399601
+    },
+    {
+      "label": "check_release_readiness",
+      "method": "tools/call",
+      "id": 3,
+      "ms": 70,
+      "ok": true,
+      "note": "BLOCKED · 35/100 · 4ac477f0a659",
+      "sentAt": 1797663399602
+    },
+    {
+      "label": "list_release_blockers",
+      "method": "tools/call",
+      "id": 4,
+      "ms": 2,
+      "ok": true,
+      "note": "BLOCKED · 35/100 · 4ac477f0a659",
+      "sentAt": 1797663399672
+    },
+    {
+      "label": "explain_readiness_check",
+      "method": "tools/call",
+      "id": 5,
+      "ms": 1,
+      "ok": true,
+      "note": "duesweep · weight 5",
+      "sentAt": 1797663399674
+    },
+    {
+      "label": "bad-argument",
+      "method": "tools/call",
+      "id": 6,
+      "ms": 0,
+      "ok": true,
+      "note": "unexpected-argument: check-release-readiness does not take \"project\".",
+      "sentAt": 1797663399675
+    },
+    {
+      "label": "unknown-tool",
+      "method": "tools/call",
+      "id": 7,
+      "ms": 0,
+      "ok": false,
+      "note": "JSON-RPC error -32602: Unknown tool \"delete-release\".",
+      "sentAt": 1797663399676
+    },
+    {
+      "label": "repeat-call",
+      "method": "tools/call",
+      "id": 8,
+      "ms": 19,
+      "ok": true,
+      "note": "BLOCKED · 35/100 · 4ac477f0a659",
+      "sentAt": 1797663399676
+    },
+    {
+      "label": "ping",
+      "method": "ping",
+      "id": 9,
+      "ms": 0,
+      "ok": true,
+      "note": "",
+      "sentAt": 1797663399696
+    }
+  ],
+  "determinism": {
+    "hashes": [
+      "4ac477f0a6597f7dd696e58d7d1d63a63f3d229da8a7fae6bcf62c9f62d27814",
+      "4ac477f0a6597f7dd696e58d7d1d63a63f3d229da8a7fae6bcf62c9f62d27814",
+      "4ac477f0a6597f7dd696e58d7d1d63a63f3d229da8a7fae6bcf62c9f62d27814"
+    ],
+    "unique": 1,
+    "deterministic": true,
+    "repeatedCall": [
+      19
+    ]
+  },
+  "stderr": []
+}
