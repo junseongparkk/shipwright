@@ -87,7 +87,7 @@ Then **Distribute → Sharing** in the developer console to get the installation
 
 Requirements: Node 20+, a free Atlassian developer account, `read:jira-work` only. The app never writes to Jira.
 
-**2027-01-05 note:** Atlassian will require `app.rovo` metadata for apps that declare `rovo:mcp`. The current schema (`@forge/manifest@13.11.0`, 2026-12-17) rejects that property, so it is not in the manifest yet; add it at the first deploy after that date.
+**Planned 2027-01-05 change (noted 2026-12-25):** Atlassian will require `app.rovo` metadata for apps that declare `rovo:mcp`. The current schema (`@forge/manifest@13.11.0`, 2026-12-17) rejects that property, so it is not in the manifest yet; add it at the first deploy on or after that date.
 
 ## Layout
 
