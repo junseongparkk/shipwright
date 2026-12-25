@@ -26,7 +26,9 @@ verdict: BLOCKED · readiness 35/100 · 45 issues in scope
 
 ¹ Jira's development-information endpoint is **not part of the published REST API** and a Forge app may be refused it (401, "scope does not match"). Shipwright treats that as *unavailable* and skips the check with the reason shown. It never reads the absence as "no open pull requests". See `docs/scope-audit.md`.
 
-The score is the weighted share of checks that pass (a warning counts half). Two checks are **required**: while a blocker or an unresolved dependency exists, the verdict stays `BLOCKED` regardless of the score. A check that cannot run (no start date, no release date, no development information) is shown as **Skipped** and left out of the score, never guessed.
+The score is computed in `src/core/checks.js` as `round(100 × earned ÷ weightTotal)`: a **pass** earns the check's full weight, a **warning** earns half, a **fail** earns nothing, and **Skipped** checks are left out of both sides of the fraction, never guessed. The weights in the table sum to **115**, so `weightTotal` is the sum of the weights of the checks that actually ran: **115** when all ten run, **105** when *Pull requests merged* (10) is skipped, and lower still when *Scope stayed inside the plan* (10) or *Due dates fit the release* (5) is skipped as well. The `35/100` above is a full ten-check read: 40 earned out of 115 (34.8%), rounded to 35.
+
+Two checks are **required**: while a blocker or an unresolved dependency exists, the verdict stays `BLOCKED` regardless of the score. A check that cannot run (no start date, no release date, no development information) is shown as **Skipped** and left out of the score, never guessed.
 
 ## What is new in v5 (2.2.1, this build)
 
